@@ -1,0 +1,11 @@
+packages:
+  "zustand": "State management for the shopping cart with localStorage persistence"
+  "framer-motion": "Smooth drawer animations and layout transitions"
+  "clsx": "Utility for conditionally joining classNames"
+  "tailwind-merge": "Utility to resolve Tailwind CSS class conflicts"
+
+images: []
+
+notes:
+  - Frontend-only application using mock data for the product catalog.
+  - Cart state is managed by Zustand and persisted to localStorage.
